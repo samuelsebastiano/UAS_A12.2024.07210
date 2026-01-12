@@ -1,0 +1,444 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f0f;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+}
+
+/* ===============================
+   CARD UMUM
+================================ */
+.card {
+  background: #1e1e1e;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(255, 200, 0, 0.25);
+}
+
+/* CARD LEBAR (ADMIN) */
+.card.wide {
+  width: 95%;
+  max-width: 1300px;
+  margin: 40px auto;
+}
+
+/* ===============================
+   LOGIN & REGISTER
+================================ */
+.card.login {
+  width: 360px;
+  margin: 90px auto;
+  text-align: center;
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  margin-bottom: 18px;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 14px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  background: #ffc400;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffb300;
+}
+
+.small {
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.small a {
+  color: #ffc400;
+  text-decoration: none;
+}
+
+.error {
+  margin-top: 10px;
+  color: #ff4d4d;
+}
+
+/* ===============================
+   DASHBOARD ADMIN
+================================ */
+.dashboard {
+  width: 95%;
+  max-width: 1400px;
+  margin: 40px auto;
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 0 30px rgba(255, 200, 0, 0.25);
+}
+
+.dashboard h2 {
+  margin-bottom: 15px;
+}
+
+.logout {
+  float: right;
+  color: #ff4d4d;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   TABLE DATABASE STYLE
+================================ */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.table th {
+  background: #ffc400;
+  color: #000;
+  padding: 12px;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  text-align: center;
+}
+
+/* ===============================
+   STATUS WARNA
+================================ */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.menunggu {
+  background: #f39c12;
+  color: #000;
+}
+
+.dipanggil {
+  background: #3498db;
+  color: #fff;
+}
+
+.selesai {
+  background: #2ecc71;
+  color: #000;
+}
+
+/* ===============================
+   BUTTON AKSI
+================================ */
+.btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin: 2px;
+}
+
+.btn-call {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-done {
+  background: #2ecc71;
+  color: #000;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: #fff;
+}
+
+/* ===============================
+   USER ANTRIAN
+================================ */
+.antrian-card {
+  width: 360px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.antrian-card h1 {
+  font-size: 60px;
+  margin: 15px 0;
+  color: #ffc400;
+}
+
+.back-login {
+  display: inline-block;
+  margin-top: 20px;
+  color: #ffc400;
+  text-decoration: none;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 15px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .card.login,
+  .antrian-card {
+    width: 90%;
+  }
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #111;
+  box-shadow: 0 2px 10px rgba(0,0,0,.6);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-logo {
+  width: 40px;
+}
+
+.nav-right a {
+  margin-left: 15px;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: #ffc400;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-btn.outline {
+  background: transparent;
+  border: 2px solid #ffc400;
+  color: #ffc400;
+}
+
+/* ===== HERO ===== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 40px;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  color: #ccc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-btn .btn {
+  margin-right: 15px;
+}
+
+.hero-img img {
+  width: 260px;
+  filter: drop-shadow(0 0 25px rgba(255,200,0,.4));
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn.primary {
+  background: #ffc400;
+  color: #000;
+}
+
+.btn.secondary {
+  border: 2px solid #ffc400;
+  color: #ffc400;
+}
+
+/* ===== INFO ===== */
+.info {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.info h2 {
+  margin-bottom: 40px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.info-box {
+  background: #1e1e1e;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(255,200,0,.15);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width: 768px){
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img {
+    width: 180px;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+}
+
+/* ===============================
+   AMBIL.PHP (USER ANTRIAN DETAIL)
+================================ */
+
+.antrian-card {
+  width: 380px;
+  margin: 80px auto 30px;
+  background: #1e1e1e;
+  padding: 28px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(255, 196, 0, 0.3);
+}
+
+.antrian-card h2 {
+  margin-bottom: 12px;
+}
+
+.antrian-card p {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.antrian-card h1 {
+  font-size: 64px;
+  margin: 15px 0;
+  color: #ffc400;
+}
+
+#notif {
+  width: 380px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#notif h2 {
+  margin-bottom: 6px;
+}
+
+/* LIST ANTRIAN LAIN */
+#listAntrian ul {
+  list-style: none;
+  padding: 0;
+}
+
+#listAntrian li {
+  background: #2a2a2a;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* BATAL ANTRIAN */
+.btn-delete {
+  background: #e74c3c;
+  color: #fff;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+}
+
+/* RESPONSIVE AMBIL */
+@media (max-width: 480px) {
+  .antrian-card,
+  #notif {
+    width: 92%;
+  }
+}
+/* ===============================
+   BATAL.PHP (USER BATAL ANTRIAN)
